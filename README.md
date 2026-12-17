@@ -36,3 +36,12 @@ Instructions on building and testing Chart.js can be found in [the documentation
 ## License
 
 Chart.js is available under the [MIT license](LICENSE.md).
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [chartjs/Chart.js](https://github.com/chartjs/Chart.js), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/chartjs/Chart.js
